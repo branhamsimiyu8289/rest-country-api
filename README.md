@@ -1,7 +1,6 @@
 # REST Countries CLI
 
-A small Python command-line application that looks up a country using the
-## [REST Countries API](https://restcountries.com/docs/countries). Enter a
+A small Python command-line application that looks up a country using the[REST Countries API](https://restcountries.com/docs/countries). Enter a
 country name in the terminal to view its common name, capital, population,
 and currency code(s).
 
